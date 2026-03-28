@@ -10,13 +10,27 @@ Entity Framework Core (ORM)
 
 SQLite (Banco de dados)
 
-## 🏁 Como rodar a aplicação
-Não esqueça de colocar os comandos que você aprendeu, pois isso mostra que você domina o terminal:
+## Como Rodar o Projeto
+Para executar esta API localmente, siga os passos abaixo:
 
-git clone https://github.com/seu-usuario/nome-do-repo.git
+Pré-requisitos
+Possuir o SDK do .NET 8 (ou superior) instalado.
 
-dotnet restore
+(Opcional) Ferramenta dotnet-ef instalada para gerenciar o banco de dados.
 
-dotnet ef database update
+## Passo a Passo
 
-dotnet run
+#1. Clonar o repositório:
+  git clone https://github.com/seu-usuario/seu-repositorio.git
+  cd seu-repositorio
+
+#2. Restaurar as dependências:
+  dotnet restore
+
+#3. Preparar o Banco de Dados (SQLite):
+#   Execute as migrações para criar o arquivo loja.db localmente:
+  dotnet ef database update
+
+#4. Executar a aplicação:
+#    Para rodar com o recurso de Hot Reload (o servidor reinicia automaticamente ao salvar alterações), utilize:
+  dotnet watch
