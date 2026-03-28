@@ -21,16 +21,24 @@ Possuir o SDK do .NET 8 (ou superior) instalado.
 ## Passo a Passo
 
 #1. Clonar o repositório:
+```
   git clone https://github.com/seu-usuario/seu-repositorio.git
   cd seu-repositorio
+```
 
 #2. Restaurar as dependências:
+```
   dotnet restore
+```
 
 #3. Preparar o Banco de Dados (SQLite):
-#   Execute as migrações para criar o arquivo loja.db localmente:
+  Execute as migrações para criar o arquivo loja.db localmente:
+```
   dotnet ef database update
+```
 
 #4. Executar a aplicação:
-#    Para rodar com o recurso de Hot Reload (o servidor reinicia automaticamente ao salvar alterações), utilize:
+    Para rodar com o recurso de Hot Reload (o servidor reinicia automaticamente ao salvar alterações), utilize:
+```
   dotnet watch
+```
